@@ -9,7 +9,7 @@ https://thoth-rsl.online/public/docs/dev
 **Thoth Book**
 [thoth-rsl.online/guide](https://diegos-personal-organization.gitbook.io/index/)
 
-## Regra uso do Git
+## Regra Dev uso do Git
 
 1. Crie sempre uma nova branche a partir de **"develop"**
 1. **Nomeie a branche** seguindo o seguinte padrão para bug ou feature: `bug/idIssue@Título da tarefa`
