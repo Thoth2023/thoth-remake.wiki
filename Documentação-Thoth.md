@@ -3,7 +3,7 @@ Welcome to the thoth2.0 wiki!
 **Documentação - Regras de Negócio:**
 https://thoth-rsl.online/public/docs/mapping/ 
 
-**Documentação Técnica:**
+**Documentação Técnica:** (criar)
 https://thoth-rsl.online/public/docs/dev
 
 **Thoth Book**
