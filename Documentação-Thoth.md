@@ -6,7 +6,7 @@ https://thoth-rsl.online/public/docs/mapping/
 **Documentação Técnica:** (criar)
 https://thoth-rsl.online/public/docs/dev
 
-**Thoth Book**
+**Thoth Book** (atualizar/criar)
 [thoth-rsl.online/guide](https://diegos-personal-organization.gitbook.io/index/)
 
 ## Regra Dev uso do Git
