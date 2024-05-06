@@ -30,6 +30,6 @@ Caso de algum erro ao atualizar as dependências, o mais rápido é:
     1.2- rodar o comando e reinstalar todas as dependências novamente (se der limpar o cache): 
 `# composer install ou composer install --no--cache ` 
 
-2- Atualizar o banco de dados, caso tenha alterações de DataBase:
+**2- Atualizar o banco de dados, caso tenha alterações de DataBase:**
 
 `# php artisan migrate:refresh --seed`
