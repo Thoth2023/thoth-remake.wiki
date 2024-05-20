@@ -33,3 +33,6 @@ Caso de algum erro ao atualizar as dependências, o mais rápido é:
 **2- Atualizar o banco de dados, caso tenha alterações de DataBase:**
 
 `# php artisan migrate:refresh --seed`
+
+### Desenvolvendo com Livewire na Thoth
+* Tutorial passo-a-passo: https://github.com/matheusboeira/tutorial-livewire
