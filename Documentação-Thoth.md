@@ -1,7 +1,7 @@
 Welcome to the thoth2.0 wiki!
 
 **Documentação - Regras de Negócio:**
-https://thoth-slr/public/docs/mapping/ 
+https://thoth-slr.com/public/docs/mapping/ 
 
 **Thoth Book** (atualizar/criar)
 [thoth-rsl.online/guide](https://diegos-personal-organization.gitbook.io/index/)
