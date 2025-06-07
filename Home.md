@@ -9,21 +9,21 @@ Bem-vindo à documentação central da Thoth. Esta wiki serve como a fonte para 
 Abaixo estão os links para todas as seções importantes da documentação.
 
 ### 🏛️ 1. Arquitetura do Sistema
-* **[Visão Geral da Arquitetura](./Arquitetura-do-Sistema.md)**
-* **[Diagrama de Componentes](./Arquitetura-do-Sistema.md#diagrama-de-componentes)**
-* **[Diagrama de Classes](./Arquitetura-do-Sistema.md#diagrama-de-classes)**
-* **[Modelo de Dados (Modelo ER)](./Arquitetura-do-Sistema.md#modelo-de-dados-modelo-er)**
+* **[Visão Geral da Arquitetura](./Arquitetura-do-Sistema)**
+* **[Diagrama de Componentes](./Diagrama-de-Componentes)**
+* **[Diagrama de Classes](./Diagrama-de-Classes)**
+* **[Modelo de Dados (Modelo ER)](./Modelo-Entidade-Relacionamento)**
 
 ### 📜 2. Processos, Padrões e Convenções
-* **[BPMNs de Processos](./Processos-de-Negocio.md)**
-* **[Padrões de Nomenclatura](./Padroes-e-Convencoes.md#padrões-de-nomenclatura)**
-* **[Template de Cards](./Padroes-e-Convencoes.md#template-de-cards)**
+* **[BPMNs de Processos](./Processos-de-Trabalho)**
+* **[Padrões de Nomenclatura](./Padrões-de-Nomenclatura)**
+* **[Template de Cards](./Template-de-Cards)**
 
 ### ⚙️ 3. Detalhamento Funcional e Comportamental
-* **[Diagramas de Sequência](./Detalhamento-Funcional.md#diagramas-de-sequência)**
+* **[Diagramas de Sequência](./Diagramas-de-Sequência)**
 
 ### ✅ 4. Qualidade e Testes
-* **[Casos de Teste](./Qualidade-e-Testes.md#casos-de-teste)**
+* **[Casos de Teste](./Casos-de-Teste)**
 
 ---
 
