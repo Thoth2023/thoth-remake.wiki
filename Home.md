@@ -1,4 +1,4 @@
-# Wiki do Projeto [Nome do seu Projeto]
+# Wiki da Thoth
 
 Bem-vindo à documentação central da Thoth. Esta wiki serve como a fonte para informação técnica, de negócio e de processo relacionada ao projeto.
 
