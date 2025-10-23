@@ -19,10 +19,7 @@ Abaixo estão os links para todas as seções importantes da documentação.
 * **[Padrões de Nomenclatura](./Padrões-de-Nomenclatura)**
 * **[Template de Cards](./Template-de-Cards)**
 
-### ⚙️ 3. Detalhamento Funcional e Comportamental
-* **[Diagramas de Sequência](./Diagramas-de-Sequência)**
-
-### ✅ 4. Qualidade e Testes
+### ✅ 3. Qualidade e Testes
 * **[Casos de Teste](./Casos-de-Teste)**
 
 ---
