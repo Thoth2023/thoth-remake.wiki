@@ -14,14 +14,6 @@ Abaixo estão os links para todas as seções importantes da documentação.
 * **[Diagrama de Classes](./Diagrama-de-Classes)**
 * **[Modelo de Dados (Modelo ER)](./Modelo-Entidade-Relacionamento)**
 
-### 📜 2. Processos, Padrões e Convenções
-* **[BPMNs de Processos](./Processos-de-Trabalho)**
-* **[Padrões de Nomenclatura](./Padrões-de-Nomenclatura)**
-* **[Template de Cards](./Template-de-Cards)**
-
-### ✅ 3. Qualidade e Testes
-* **[Casos de Teste](./Casos-de-Teste)**
-
 ---
 
 ## 🔗 Links Úteis
