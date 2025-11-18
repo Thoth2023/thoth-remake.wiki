@@ -97,38 +97,6 @@ Controlam acesso e processamento de requisições:
    - Snowballing (técnica de rastreamento de referências)
 
 2.1 **Arquitetura Snowballing**
-flowchart TD
-
-    UI[Livewire UI\nManual/Automático]:::ui
-    CTRL[SnowballingController]:::ui
-    SVC[SnowballingService\n(Orquestrador)]:::core
-
-    CR[CrossRef\nfetchReferences(), fetchCitedBy()]:::crossref
-    S2[Semantic Scholar\nfetch(), resolveTitle()]:::semantic
-    OA[OpenAlexService\nenrich(), getByDOI()]:::openalex
-
-    MERGE[Normalização + Relevância + Enriquecimento OpenAlex]:::core
-    UPSERT[upsertSnowballingItem]:::core
-    JOBS[Jobs Queue\nProcessReferences\nProcessReferencesRelevant]:::core
-    DB[(Banco de Dados\npapers_snowballing / papers)]:::db
-
-    UI --> CTRL --> SVC
-
-    SVC --> CR
-    SVC --> S2
-    SVC --> OA
-    CR --> MERGE
-    S2 --> MERGE
-    OA --> MERGE
-
-    MERGE --> UPSERT --> JOBS --> DB
-
-    classDef ui fill:#a78bfa,stroke:#000,color:#fff
-    classDef core fill:#fb923c,stroke:#000,color:#fff
-    classDef semantic fill:#60a5fa,stroke:#000,color:#000
-    classDef crossref fill:#facc15,stroke:#000,color:#000
-    classDef openalex fill:#4ade80,stroke:#000,color:#000
-    classDef db fill:#1f2937,stroke:#fff,color:#fff
 
 
 3. **Relatório**
